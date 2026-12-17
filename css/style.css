@@ -45,11 +45,6 @@ body {
     color: var(--main-page-text-color);
     font-family: var(--font-body);
     text-align: center;
-
-    /* gap: 24px;
-    display: flex;
-    flex-direction: column;
-    align-items: center; */
 }
 
 .home {
@@ -70,10 +65,6 @@ body {
 .header-block-content {
     min-height: 88px;
     font-size: var(--heading-size);
-
-    /* width: 100%;
-    justify-content: center;
-    color: var(--main-page-text-color); */
 }
 
 .particles {
@@ -87,7 +78,6 @@ body {
 
 /* Accordion cards */
 .accordion {
-    /* width: 100%; */
     display: flex;
     justify-content: center;
     padding: 56px;
@@ -103,12 +93,10 @@ body {
 
 /* Main site content */
 .accordion-block {
-    height: calc(60vh - 50px);
+    height: min(100%, calc(60vh - 50px));
     width: min(var(--content-width), 80vw);
     gap: 16px;
     padding-block: clamp(0.75rem, 5vh, 3.5rem);
-    /* padding: 0;
-    margin: 0; */
 }
 
 .accordion-block:hover {
@@ -195,7 +183,6 @@ body {
     font-weight: 400;
     line-height: 1.2;
     overflow-wrap: anywhere;
-    /* white-space: normal; */
 }
 
 .accordion-block li:hover {
@@ -215,74 +202,6 @@ body {
     scale: 1;
 }
 
-/* .accordion-block li .accordion-block-content {
-    position: absolute;
-    inset: 0;
-    z-index: 3;
-    color: #fff;
-    padding: 8px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(255, 255, 255, 0));
-    opacity: 0;
-    visibility: hidden;
-    transition: 0.3s;
-}
-
-.accordion-block:hover {
-    gap: 0;
-}
-
-.accordion-block li .accordion-block-content span {
-    position: absolute;
-    z-index: 4;
-    left: 50%;
-    bottom: 48px;
-    translate: -50%;
-    scale: 0.85;
-    visibility: hidden;
-    opacity: 0;
-    transition: 0.3s;
-}
-
-.accordion-block li:hover {
-    flex: 4 1 0;
-    transform: scale(1.1);
-    z-index: 10;
-    opacity: 1;
-}
-
-.accordion-block li:hover .accordion-block-content {
-    opacity: 1;
-    visibility: visible;
-    cursor: pointer;
-}
-
-.accordion-block li:hover span {
-    scale: 1;
-    opacity: 1;
-    visibility: visible;
-}
-
-.accordion-block-content {
-    visibility: hidden;
-    z-index: 5;
-}
-
-.open-accordion-block {
-    display: block;
-    width: 100%;
-    height: 100%;
-    position: relative;
-    padding: 0;
-    border: 0;
-    border-radius: inherit;
-    overflow: hidden;
-    background: transparent;
-    cursor: pointer;
-} */
-
 /* Bottom of the site styling sans text */
 .footer {
     margin-top: clamp(0.5rem, 3vh, 2rem);
@@ -297,10 +216,6 @@ body {
 /* Content for the footer */
 .footer-links {
     gap: calc(var(--grid) * 2);
-    /* list-style: none;
-    display: flex;
-    margin: 0;
-    padding: 0; */
 }
 
 .footer-buttons {
@@ -308,11 +223,6 @@ body {
     width: 48px;
     height: 48px;
     text-decoration: none;
-    /* padding: 0;
-    border: none;
-    background: transparent;
-    box-shadow: none;
-    cursor: pointer; */
 }
 
 .footer-buttons img {
@@ -414,8 +324,6 @@ body {
 
     cursor: pointer;
 
-    /* opacity: 1;
-    transform: translateY(8px); */
     transform: translateX(-4px);
     transition: opacity 200ms ease 150ms, transform 200ms ease 150ms;
 }
@@ -455,7 +363,6 @@ body {
 .panel-block-content-title {
     text-align: center;
     font-size: clamp(32px, 6vw, 64px);
-    /* color: var(--main-page-background); */
 }
 
 .panel-block-content-body {
@@ -510,8 +417,6 @@ body {
 
 .bio-image {
     display: block;
-    /* object-fit: cover;
-    object-position: center; */
 }
 
 @media (max-width: 700px) {
@@ -572,8 +477,32 @@ body {
         padding: 12px;
         margin: 0 auto;
     }
+}
 
-    /* [data-key="about"] .panel-block-content-body-bio {
-        order: 1;
-    } */
+@media (max-height: 40rem) {
+    body {
+        overflow: auto;
+    }
+
+    .home {
+        height: auto;
+        min-height: 100%;
+        grid-template-rows: auto 1fr auto;
+    }
+
+    .accordion {
+        padding-block: 1rem;
+    }
+
+    .accordion-block {
+        height: 12rem;
+        padding-block: 0;
+    }
+}
+
+@media (max-height: 40rem) and (max-width: 700px) {
+    .accordion-block {
+        height: auto;
+        grid-template-rows: repeat(2, 9rem);
+    }
 }
