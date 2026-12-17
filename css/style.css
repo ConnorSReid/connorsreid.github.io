@@ -215,7 +215,7 @@ body {
     scale: 1;
 }
 
-.accordion-block li .accordion-block-content {
+/* .accordion-block li .accordion-block-content {
     position: absolute;
     inset: 0;
     z-index: 3;
@@ -281,7 +281,7 @@ body {
     overflow: hidden;
     background: transparent;
     cursor: pointer;
-}
+} */
 
 /* Bottom of the site styling sans text */
 .footer {
@@ -514,7 +514,7 @@ body {
     object-position: center; */
 }
 
-@media (max-width: 700px) or (min-height: 420px) {
+@media (max-width: 700px) {
     .accordion {
         padding: 24px;
     }
