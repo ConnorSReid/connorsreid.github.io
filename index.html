@@ -12,12 +12,8 @@
     <div class="home">
         <!--Heading-->
         <header class="header">
-            <div class="header-block">
-                <div class="header-block-content">
-                    <h1 class="title">Connor Reid's Portfolio</h1>
-                    <p>Electrical Engineer | Cal Poly, SLO student</p>
-                </div>
-            </div>
+            <h1 class="title">Connor Reid's Portfolio</h1>
+            <p>Electrical Engineer | Cal Poly, SLO student</p>
         </header>
 
         <!--Accordion Block of Website Content-->
@@ -25,165 +21,134 @@
             <ul class="accordion-block">
                 <li class="about">
                     <button class="open-accordion-block" type="button" data-key="about" data-title="About Me">
-                        <img src="/Images/1000013532.jpg" alt="About Me Picture" />
-                        <div class="accordion-block-content">
-                            <span>
-                                <h2>About Me</h2>
-                            </span>
-                        </div>
+                        <img src="/Images/1000013532.jpg" alt="" />
+                        <span class="accordion-block-content">About Me</span>
                     </button>
                 </li>
+
                 <li class="statement">
                     <button class="open-accordion-block" type="button" data-key="statement" data-title="Personal Statement">
-                        <img src="/Images/20250920_160553.jpg" alt="Persoanl Statement Picture" />
-                        <div class="accordion-block-content">
-                            <span>
-                                <h2>Personal Statement</h2>
-                            </span>
-                        </div>
+                        <img src="/Images/20250920_160553.jpg" alt="" />
+                        <span class="accordion-block-content">Personal Statement</span>
                     </button>
                 </li>
+
                 <li class="projects">
                     <button class="open-accordion-block" type="button" data-key="projects" data-title="Projects/Initiatives">
-                        <img src="/Images/20251203_191213(1).jpg" alt="Projects and Initiatives Picture" />
-                        <div class="accordion-block-content">
-                            <span>
-                                <h2>Projects/Initiatives</h2>
-                            </span>
-                        </div>
+                        <img src="/Images/20251203_191213(1).jpg" alt="" />
+                            <span class="accordion-block-content">Projects/Initiatives</span>
                     </button>
                 </li>
+
                 <li class="resume">
                     <button class="open-accordion-block" type="button" data-key="resume" data-title="Resumé">
-                        <img src="/Images/20251029_202450.jpg" alt="Resumé Picture" />
-                        <div class="accordion-block-content">
-                            <span>
-                                <h2>Resumé</h2>
-                            </span>
-                        </div>
+                        <img src="/Images/20251029_202450.jpg" alt="" />
+                        <span class="accordion-block-content">Résumé</span>
                     </button>
                 </li>
             </ul>
 
             <!--Accordion block content revealed at click-->
             <div id="panelContent" hidden>
-                <section data-key="about" id="about" hidden>
-                    <div class="panel-block-content">
-                        <div class="panel-block-content-body">
-                            <div class="panel-block-content-body-grid">
-                                <div class="panel-block-content-body-bio">
-                                    <p>Hello! I'm Connor and I'm currently a student at Cal Poly, San Luis Obispo
-                                         studying Electrical Engineering with a consentration in Electronics, Controls,
-                                         and Communication and aquiring my minors in Physics. My technical skills in the electrical field
-                                         stem from being a member of my high school's robotics team—the Issaquah Robotics
-                                         Society, 1318—and now as a member of the Cal Poly Rose Float.
-                                    </p>
-                                    <ul>
-                                        <li>[...]</li>
-                                        <li>[...]</li>
-                                    </ul>
-                                </div>
+                <section data-key="about">
+                    <div class="panel-block-content-body-grid">
+                        <p class="panel-block-content-body-bio">Hello! I'm Connor and I'm currently a student at Cal Poly, San Luis Obispo
+                                studying Electrical Engineering with a consentration in Electronics, Controls,
+                                and Communication and aquiring my minors in Physics. My technical skills in the electrical field
+                                stem from being a member of my high school's robotics team—the Issaquah Robotics
+                                Society, 1318—and now as a member of the Cal Poly Rose Float.
+                        </p>
 
-                                <div class="panel-block-content-body-media">
-                                    <img class="bio-image" src="/Images/20250630_134226(1).jpg" alt="Me at teamLab Borderless">
-                                </div>
-                            </div>
-
-                            <hr />
-
-                            <h2>Skills</h2>
-                            <ul>
-                                <li>Coding: Java is the language I’m currently most comfortable with and I have a certification 
-                                     through Certiport; I’ve also learned JavaScript, C++, and while making this website, some HTML and CSS</li>
-                                        <ul><li>Java certification: <a href="https://verify.certiport.com/" target="_blank">Information Technology Specialist in Java</a> [credential ID: "wyo8p-48Ju"]</li></ul>
-                                <li>Software: The primary schematic software I’ve engaged with is EasyEDA and KiCAD
-                                     and for the CAD software: OnShape; I’m also working on my skills in LTspice, MatLab, Vivado, and GitHub</li>
-                                <li>I also know my way around spreadsheets, having used Notion for organizing my school work
-                                     and planning future years at Cal Poly, tracked volunteer hours for my robotics club’s
-                                     local outreach, and worked on closet organization for the electrical parts the team would need with Google Sheets</li>
-                            </ul>
-
-                            <hr />
-
-                            <h2>Experience</h2>
-                            <ul>
-                                <li>Robotics electrical sub-team: working alongside the other electrical veterans, I built
-                                     and organized an <mark>off-season training schedule</mark> to ensure the incoming rookies
-                                     for our team were well prepared for build-season. This included <mark>schematic training</mark>,
-                                     <mark>understanding CAN-busses</mark>, <mark>Ohm’s law</mark>, <mark>typical wiring of a robot</mark>,
-                                     <mark>and hands-on training</mark>. In a given year, training the electrical sub-team would consist
-                                     of organizing around <mark>ten to thirty rookies</mark></li>
-                            </ul>
+                        <div class="panel-block-content-body-media">
+                            <img class="bio-image" src="/Images/20250630_134226(1).jpg" alt="Me at teamLab Borderless">
                         </div>
+                    </div>
+
+                    <hr>
+
+                    <h2>Skills</h2>
+                    <ul>
+                        <li>Coding: Java is the language I’m currently most comfortable with and I have a certification 
+                                through Certiport; I’ve also learned JavaScript, C++, and while making this website, some HTML and CSS</li>
+                                <ul>
+                                    <li>Java certification: <a href="https://verify.certiport.com/" target="_blank">Information Technology Specialist in Java</a> [credential ID: "wyo8p-48Ju"]</li>
+                                </ul>
+                        <li>Software: The primary schematic software I’ve engaged with is EasyEDA and KiCAD
+                                and for the CAD software: OnShape; I’m also working on my skills in LTspice, MatLab, Vivado, and GitHub</li>
+                        <li>I also know my way around spreadsheets, having used Notion for organizing my school work
+                                and planning future years at Cal Poly, tracked volunteer hours for my robotics club’s
+                                local outreach, and worked on closet organization for the electrical parts the team would need with Google Sheets</li>
+                    </ul>
+
+                    <hr>
+
+                    <h2>Experience</h2>
+                    <ul>
+                        <li>Robotics electrical sub-team: working alongside the other electrical veterans, I built
+                                and organized an <mark>off-season training schedule</mark> to ensure the incoming rookies
+                                for our team were well prepared for build-season. This included <mark>schematic training</mark>,
+                                <mark>understanding CAN-busses</mark>, <mark>Ohm’s law</mark>, <mark>typical wiring of a robot</mark>,
+                                <mark>and hands-on training</mark>. In a given year, training the electrical sub-team would consist
+                                of organizing around <mark>ten to thirty rookies</mark></li>
+                    </ul>
+                </section>
+
+                <section data-key="statement">
+                    <div class="panel-block-content-body-grid">
+                        <h2>What I Believe In</h2>
+                        <p>I believe as an engineer, it is my responsibility to ethically engage with society through all facets of the 
+                            engineering and scientific process. This statement, although personal in regards to my moral opinions, also acts
+                            as my "call to action."  My goals as an engineer do not stand in singular to simply create, research, or discover;
+                            they corroborate with my, albeit, plainly-put moral opinions. As an engineer, I believe I can use my skills to
+                            positively impact society and that if possible to do so—whatever that may be at some time in my life, career, etc.—then 
+                            I have good reason to attempt at doing so.
+                        </p>
+
+                        <p>Speaking in such a manner seems almost like these beliefs exist on an extreme. But everything in life requires
+                            nuance and as such, nothing I personally stand with is firmly set in stone. They exist more so a framework at
+                            which I structure my intent in being a engineer.
+                        </p>
+
+                        <hr />
+
+                        <h2>My Engineering Process</h2>
+                        <p>Being both a robotics kid and now a participant of Cal Poly's Rose Float, I have had ample time to engage with team-style
+                            problem solving. 
+                        </p>
                     </div>
                 </section>
 
-                <section data-key="statement" id="statement" hidden>
-                    <div class="panel-block-content">
-                        <div class="panel-block-content-body">
-                            <div class="panel-block-content-body-grid">
-                                <div class="panel-block-content-body-statement">
-                                    <h2>What I Believe In</h2>
-                                    <p>I believe as an engineer, it is my responsibility to ethically engage with society through all facets of the 
-                                        engineering and scientific process. This statement, although personal in regards to my moral opinions, also acts
-                                        as my "call to action."  My goals as an engineer do not stand in singular to simply create, research, or discover;
-                                        they corroborate with my, albeit, plainly-put moral opinions. As an engineer, I believe I can use my skills to
-                                        positively impact society and that if possible to do so—whatever that may be at some time in my life, career, etc.—then 
-                                        I have good reason to attempt at doing so.
-                                    </p>
-
-                                    <p>Speaking in such a manner seems almost like these beliefs exist on an extreme. But everything in life requires
-                                        nuance and as such, nothing I personally stand with is firmly set in stone. They exist more so a framework at
-                                        which I structure my intent in being a engineer.
-                                    </p>
-
-                                    <hr />
-
-                                    <h2>My Engineering Process</h2>
-                                    <p>Being both a robotics kid and now a participant of Cal Poly's Rose Float, I have had ample time to engage with team-style
-                                        problem solving. 
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <section data-key="projects">
+                    <p>[To be filled in]</p>
                 </section>
 
-                <section data-key="projects" hidden>
-                    <h1>Projects/Intiatives</h1>
-                </section>
-
-                <section data-key="resume" hidden>
-                    <embed style="height: 100%; width: 100%; border: none;" src="Documents/Résumé.pdf" type="application/pdf">
+                <section data-key="resume">
+                    <embed src="Documents/Résumé.pdf" type="application/pdf" title="Connor Reid's résumé">
                 </section>
             </div>
         </main>
         
-        <!--Contact Information-->
+        <!--Contact Information | Icon credit: Flaticon-->
         <footer class="footer">
-            <div class="footer-block">
-                <div class="footer-block-content">
-                    <ul class="footer-links">
-                        <li>
-                            <button class="footer-buttons copy-email" type="button" aria-label="copy email">
-                                <img src="Images/email.png" alt="Email | credit: Flaticon" />
-                            </button>
-                        </li>
+            <ul class="footer-links">
+                <li>
+                    <button class="footer-buttons copy-email" type="button" aria-label="copy email">
+                        <img src="Images/email.png" alt="" />
+                    </button>
+                </li>
 
-                        <li>
-                            <a class="footer-buttons" href="https://www.linkedin.com/in/connorscottreid/" target="_blank" rel="noopener noreferrer" aria-label="open LinkedIn">
-                                <img src="Images/linkedin.png" alt="LinkedIn | credit: Flaticon" />
-                            </a>
-                        </li>
+                <li>
+                    <a class="footer-buttons" href="https://www.linkedin.com/in/connorscottreid/" target="_blank" rel="noopener noreferrer" aria-label="open LinkedIn">
+                        <img src="Images/linkedin.png" alt="" />
+                    </a>
+                </li>
 
-                        <li>
-                            <a class="footer-buttons" href="https://github.com/ConnorSReid" target="_blank" rel="noopener noreferrer" aria-label="open GitHub">
-                                <img src="Images/github.png" alt="GitHub | credit: Flaticon" />
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+                <li>
+                    <a class="footer-buttons" href="https://github.com/ConnorSReid" target="_blank" rel="noopener noreferrer" aria-label="open GitHub">
+                        <img src="Images/github.png" alt="" />
+                    </a>
+                </li>
+            </ul>
         </footer>
 
             <!--Expanded content from the accordion-->
@@ -191,12 +156,8 @@
             <div class="panel-block" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
                 <button class="close-panel-block" type="button" aria-label="Close">&times;</button>
 
-                <div class="panel-block-content">
-                    <h1 id="panelTitle" class="panel-block-content-title"></h1>
-                    <div class="panel-block-content-body">
-                        <p>[content]</p>
-                    </div>
-                </div>
+                <h2 id="panelTitle" class="panel-block-content-title"></h2>
+                <div class="panel-block-content-body"></div>
             </div>
         </div>
 
