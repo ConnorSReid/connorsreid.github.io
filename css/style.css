@@ -111,7 +111,6 @@ body {
     flex: 1 1 0;
     min-width: 0;
     border-radius: var(--rectangle-radius);
-    opacity: 0.75;
     cursor: pointer;
 }
 
@@ -147,13 +146,16 @@ body {
 
 .accordion-block img {
     z-index: 2;
-    filter: grayscale(0.4);
+    filter: grayscale(0.4) brightness(0.75);
+}
+
+.accordion-block li:hover img {
+    filter: grayscale(0.4) brightness(1);
 }
 
 .accordion-block-content,
 .accordion-block-content span {
     opacity: 0;
-    visibility: hidden;
 }
 
 .open-accordion-block::after {
